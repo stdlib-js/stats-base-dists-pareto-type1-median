@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-31)
+## Unreleased (2026-12-11)
 
 <section class="features">
 
@@ -34,6 +34,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`6658c49`](https://github.com/stdlib-js/stdlib/commit/6658c49f8d767a1f7bb813d299c76c6bf0bc3f03) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/median` [(#17341)](https://github.com/stdlib-js/stdlib/pull/17341) _(by Razeen Shaheed)_
 -   [`d525ccc`](https://github.com/stdlib-js/stdlib/commit/d525ccc39f1cf0d580a5525eb4f99aadf9d337d8) - **feat:** add C implementation for `stats/base/dists/pareto-type1/median` [(#10079)](https://github.com/stdlib-js/stdlib/pull/10079) _(by Siddhartha Mondal, stdlib-bot, Philipp Burckhardt)_
 -   [`2f6c686`](https://github.com/stdlib-js/stdlib/commit/2f6c686a77739f4d4b33c717457c7698f791e968) - **test:** migrate `stats/base/dists/pareto-type1/median` to ULP-based assertions [(#14155)](https://github.com/stdlib-js/stdlib/pull/14155) _(by Athan Reines)_
 -   [`2671115`](https://github.com/stdlib-js/stdlib/commit/2671115d6032e59f3ada1b661085d8999f31a88c) - **refactor:** add explicit `isnan` guards [(#13343)](https://github.com/stdlib-js/stdlib/pull/13343) _(by Philipp Burckhardt)_
@@ -50,10 +51,11 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Siddhartha Mondal
 
 </section>
